@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>作业作答 - 打印版</title>
+<style>
+    @page {
+        size: A4;
+        margin: 2cm;
+    }
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        font-family: "SimSun", "宋体", "Times New Roman", serif;
+        font-size: 12pt;
+        line-height: 1.8;
+        color: #000;
+        background: #fff;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        font-size: 18pt;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #333;
+        padding-bottom: 10px;
+    }
+    .header-info {
+        text-align: center;
+        font-size: 11pt;
+        color: #333;
+        margin-bottom: 30px;
+    }
+    .type-header {
+        font-size: 14pt;
+        font-weight: bold;
+        margin-top: 30px;
+        margin-bottom: 15px;
+        padding: 8px 12px;
+        background: #e8e8e8;
+        border-left: 4px solid #666;
+        page-break-after: avoid;
+    }
+    .question {
+        margin-bottom: 20px;
+        padding: 10px 15px;
+        border-bottom: 1px solid #ccc;
+        page-break-inside: avoid;
+    }
+    .question:last-child {
+        border-bottom: none;
+    }
+    .question-stem {
+        font-size: 12pt;
+        margin-bottom: 10px;
+    }
+    .question-type {
+        color: #666;
+        font-size: 10pt;
+        margin-left: 5px;
+    }
+    .options {
+        margin-left: 20px;
+    }
+    .option {
+        margin: 5px 0;
+        line-height: 1.6;
+    }
+    .fill-blank {
+        margin-left: 20px;
+        color: #999;
+        font-style: italic;
+    }
+    .answer-area {
+        margin-top: 10px;
+        padding: 15px;
+        border: 1px dashed #999;
+        min-height: 60px;
+    }
+    @media print {
+        body {
+            padding: 0;
+        }
+        .no-print {
+            display: none;
+        }
+        .question {
+            page-break-inside: avoid;
+        }
+        .type-header {
+            page-break-after: avoid;
+        }
+    }
+    .toolbar {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .toolbar button {
+        padding: 8px 20px;
+        font-size: 14px;
+        cursor: pointer;
+        background: #333;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+    }
+    .toolbar button:hover {
+        background: #555;
+    }
+</style>
+</head>
+<body>
+
+<div class="toolbar no-print">
+    <button onclick="window.print()">🖨️ 打印</button>
+</div>
+
+<h1></h1>
+<div class="header-info">
+    第二章第一节阴阳学说（秋季） | 共50题 | 满分100分
+</div>
+
+<div class="type-header">一. 单选题（共43题，86分）</div>
+<div class="question">
+<div class="question-stem">1. 万某，男，35岁。因车祸导致脾脏破裂出血被送往医院治疗，出现明显的形寒肢冷等证候，此时证候属于<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阳损及阴</div>
+<div class="option">B. 孤阳</div>
+<div class="option">C. 阴损及阳</div>
+<div class="option">D. 孤阴</div>
+<div class="option">E. 以上都不是</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">2. 李某，男，65岁。黄疸日久，面目及肌肤发黄，晦黯无光，伴心悸气短，肢软乏力，纳呆便溏，小便黄，舌淡，苔薄，脉濡细。证候分型为阴黄，脾虚湿滞型。阴黄的辨证要点正确的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 起病急</div>
+<div class="option">B. 病程短</div>
+<div class="option">C. 畏寒神疲</div>
+<div class="option">D. 口干发热</div>
+<div class="option">E. 大便秘结</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">3. 可以用阴阳互根解释的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴平阳秘</div>
+<div class="option">B. 热极生寒</div>
+<div class="option">C. 阴盛则寒</div>
+<div class="option">D. 阳虚则寒</div>
+<div class="option">E. 阳损及阴</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">4. 可以用阴阳转化解释的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴平阳秘</div>
+<div class="option">B. 热极生寒</div>
+<div class="option">C. 阴盛则寒</div>
+<div class="option">D. 阳虚则寒</div>
+<div class="option">E. 阳损及阴</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">5. 可以用阴阳对立制约解释的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴平阳秘</div>
+<div class="option">B. 热极生寒</div>
+<div class="option">C. 阴盛则寒</div>
+<div class="option">D. 阳虚则寒</div>
+<div class="option">E. 阳损及阴</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">6. 以阴阳概括说明事物，下列属阳的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 静止</div>
+<div class="option">B. 晦暗</div>
+<div class="option">C. 跳跃</div>
+<div class="option">D. 呼吸微弱</div>
+<div class="option">E. 五脏</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">7. “重阴必阳，重阳必阴”说明了阴阳的<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 相互对立</div>
+<div class="option">B. 相互消长</div>
+<div class="option">C. 互根互用</div>
+<div class="option">D. 相互转化</div>
+<div class="option">E. 相互制约</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">8. “阴在内，阳之守也”说明了阴阳之间的何种关系<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴阳交感</div>
+<div class="option">B. 阴阳依存</div>
+<div class="option">C. 阴阳对立</div>
+<div class="option">D. 阴阳消长</div>
+<div class="option">E. 阴阳转化</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">9. 属于阳中之阴的时间是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 上午</div>
+<div class="option">B. 下午</div>
+<div class="option">C. 前半夜</div>
+<div class="option">D. 后半夜</div>
+<div class="option">E. 子夜</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">10. 属于阴中之阳的时间是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 上午</div>
+<div class="option">B. 下午</div>
+<div class="option">C. 前半夜</div>
+<div class="option">D. 后半夜</div>
+<div class="option">E. 子夜</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">11. “寒极生热，热极生寒”说明了阴阳的<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 相互对立</div>
+<div class="option">B. 相互消长</div>
+<div class="option">C. 互根互用</div>
+<div class="option">D. 相互转化</div>
+<div class="option">E. 相互制约</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">12. (主题干)高某，女，56岁。出现头晕眼花，两目干涩，视力减退，胁肋灼痛，面部烘热，口干咽燥，五心烦热，潮热盗汗，舌红少苔乏津，脉弦细数。                                       该患者的证型是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 肝血虚证</div>
+<div class="option">B. 肝阴虚证</div>
+<div class="option">C. 肝郁气滞证</div>
+<div class="option">D. 肝火炽盛证</div>
+<div class="option">E. 肝阳上亢证</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">13. 高某，女，56岁。出现头晕眼花，两目干涩，视力减退，胁肋灼痛，面部烘热，口干咽燥，五心烦热，潮热盗汗，舌红少苔乏津，脉弦细数。该患者的主要发病脏腑五行属<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 木</div>
+<div class="option">B. 火</div>
+<div class="option">C. 土</div>
+<div class="option">D. 金</div>
+<div class="option">E. 水</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">14. 高某，女，56岁。出现头晕眼花，两目干涩，视力减退，胁肋灼痛，面部烘热，口干咽燥，五心烦热，潮热盗汗，舌红少苔乏津，脉弦细数。最符合该患者的护治原则是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 补血养肝</div>
+<div class="option">B. 滋阴养肝</div>
+<div class="option">C. 疏肝理气</div>
+<div class="option">D. 清肝泻火</div>
+<div class="option">E. 平肝潜阳</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">15. 高某，女，56岁。出现头晕眼花，两目干涩，视力减退，胁肋灼痛，面部烘热，口干咽燥，五心烦热，潮热盗汗，舌红少苔乏津，脉弦细数。根据中华中医药学会发布的《中医体质分类与判定》 关于中医体质9种基本类型与特征的内容，该患者体质类 型是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 气虚质</div>
+<div class="option">B. 阳虚质</div>
+<div class="option">C. 阴虚质</div>
+<div class="option">D. 痰湿质</div>
+<div class="option">E. 血瘀质</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">16. “阴盛则阳病”的含义是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴不足则阳相对亢盛</div>
+<div class="option">B. 阳有余以致阴液受损</div>
+<div class="option">C. 阴消亡则阳无所依</div>
+<div class="option">D. 阳不足则阴相对有余</div>
+<div class="option">E. 阴邪有余以致阳气受损</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">17. “阳盛则阴病”的含义是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴不足则阳相对亢盛</div>
+<div class="option">B. 阳有余以致阴液受损</div>
+<div class="option">C. 阴消亡则阳无所依</div>
+<div class="option">D. 阳不足则阴相对有余</div>
+<div class="option">E. 阴邪有余以致阳气受损</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">18. 可用阴阳转化来解释的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴盛则阳病</div>
+<div class="option">B. 阴盛则寒</div>
+<div class="option">C. 阳盛则热</div>
+<div class="option">D. 热极生寒</div>
+<div class="option">E. 阳虚阴盛</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">19. 从冬至春至夏气温的变化属于(1)<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阳长阴消</div>
+<div class="option">B. 阴长阳消</div>
+<div class="option">C. 阳随阴长</div>
+<div class="option">D. 阴随阳长</div>
+<div class="option">E. 阴阳转化</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">20. 从日中到黄昏是属于<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阳长阴消</div>
+<div class="option">B. 阴长阳消</div>
+<div class="option">C. 阳随阴长</div>
+<div class="option">D. 阴随阳长</div>
+<div class="option">E. 阴阳转化</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">21. 李某，男，27岁。3天前鼻塞，恶风、发热，服用感冒药后恶寒发热等症缓解，仅咳嗽加重，就诊时干嗽，痰稠而黏不易咯出，痰 中带血丝，咽喉干痛，口鼻干燥，舌红苔薄黄，脉浮数。患者诊断为咳嗽，辨证为<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴阳虚损</div>
+<div class="option">B. 风热犯肺</div>
+<div class="option">C. 风燥伤肺</div>
+<div class="option">D. 痰湿蕴肺</div>
+<div class="option">E. 肺阴亏耗</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">22. 李某，男，27岁。3天前鼻塞，恶风、发热，服用感冒药后恶寒发热等症缓解，仅咳嗽加重，就诊时干嗽，痰稠而黏不易咯出，痰 中带血丝，咽喉干痛，口鼻干燥，舌红苔薄黄，脉浮数。该患者病位在肺，肺用阴阳属性划分为阳，下列人体 组织结构用阴阳属性划分错误的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 心为阳</div>
+<div class="option">B. 肝为阳</div>
+<div class="option">C. 脾为阴</div>
+<div class="option">D. 肾为阴</div>
+<div class="option">E. 腰背为阳</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">23. 李某，男，27岁。3天前鼻塞，恶风、发热，服用感冒药后恶寒发热等症缓解，仅咳嗽加重，就诊时干嗽，痰稠而黏不易咯出，痰 中带血丝，咽喉干痛，口鼻干燥，舌红苔薄黄，脉浮数。下列护理措施中，错误的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 可服用发汗药物减轻发热症状</div>
+<div class="option">B. 忌烟</div>
+<div class="option">C. 忌酒</div>
+<div class="option">D. 用金银花、枇杷叶泡水代茶</div>
+<div class="option">E. 多食藕、梨、荸荠、西瓜等清凉润肺食品</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">24. 何某，女，72岁。咳喘病史20余年，日常出现咳嗽喘 促、痰液稀白、口不渴、舌淡苔白、脉弦等症，近日因重 感外邪，寒邪外束，阳气闭郁而化热，而出现咳喘息粗、 咳痰黄稠、口渴、舌红苔黄、脉数之候，此过程属于<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴阳转化</div>
+<div class="option">B. 阳长阴消</div>
+<div class="option">C. 阴阳对立</div>
+<div class="option">D. 阳消阴长</div>
+<div class="option">E. 阴消阳消</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">25. 以阴阳概括说明事物，下列属阴的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 夜</div>
+<div class="option">B. 黄、赤</div>
+<div class="option">C. 昼</div>
+<div class="option">D. 鲜明</div>
+<div class="option">E. 六腑</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">26. 阴阳的最初含义是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 日月</div>
+<div class="option">B. 动静</div>
+<div class="option">C. 气候寒暖</div>
+<div class="option">D. 日光向背</div>
+<div class="option">E. 水火</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">27. 在补阳时适当配以补阴药的治法，称为<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴中求阳</div>
+<div class="option">B. 阳中求阴</div>
+<div class="option">C. 阴病治阳</div>
+<div class="option">D. 阳病治阴</div>
+<div class="option">E. 阴阳双补</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">28. 根据阴阳的可分性，后半夜为<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阳中之阴</div>
+<div class="option">B. 阳中之阳</div>
+<div class="option">C. 阴中之阴</div>
+<div class="option">D. 阴中之阳</div>
+<div class="option">E. 阳中之太阳</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">29. 安某，男性，52岁。平素脾气暴躁，7天前因家庭矛盾与家人争吵、大怒，后出现头痛眩晕，日渐加重，现症见失眠多梦，烦躁易怒，面红，目赤，口苦，胁痛，苔薄黄，脉弦。患者辨证分型为<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 肝阳上亢</div>
+<div class="option">B. 痰灼中阻</div>
+<div class="option">C. 气血亏虚</div>
+<div class="option">D. 肾阴不足</div>
+<div class="option">E. 瘀血阻窍</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">30. 廖某，女，32岁。经期延后，量少，色淡质稀，小腹 隐痛，喜温喜按，腰酸无力，小便清长，大便稀溏，舌淡，苔白，脉沉迟无力。该患者辨证分型属于<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阳虚寒凝</div>
+<div class="option">B. 寒滞冲任</div>
+<div class="option">C. 肝郁气滞</div>
+<div class="option">D. 肾阴不足</div>
+<div class="option">E. 阴虚火旺</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">31. 廖某，女，80岁。中风复发后长期卧床，出现潮热、盗汗、五心烦热、口舌干燥、脉细数等表现，此病理表现 属于<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴盛则寒</div>
+<div class="option">B. 阳盛则热</div>
+<div class="option">C. 阳虚则寒</div>
+<div class="option">D. 阴虚则热</div>
+<div class="option">E. 阳虚则阴病</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">32. 中医中“阴病治阳”的方法适用于<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阳偏盛证</div>
+<div class="option">B. 阳偏衰证</div>
+<div class="option">C. 阴偏盛证</div>
+<div class="option">D. 阴偏衰证</div>
+<div class="option">E. 阴阳偏衰证</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">33. 陈某，建筑工人，常年高温下作业，近日被送往医院  救治，出现高热、汗出、口渴、面赤、脉数等表现，此病 理表现属于<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴盛则寒</div>
+<div class="option">B. 阳盛则热</div>
+<div class="option">C. 阳虚则寒</div>
+<div class="option">D. 阴虚则热</div>
+<div class="option">E. 阴盛则阳病</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">34. 杜某，女，35岁。昨日冒雨，夜间出现恶寒发热，鼻塞流涕，咳嗽，痰稀薄色白，今日晨起诸症未见缓解，恶寒更重，无汗 ，头 身疼痛，鼻塞流清涕，舌苔薄白 ，脉浮紧。对该患者调护原则为<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 健脾燥湿，化痰止嗽</div>
+<div class="option">B. 疏风散寒，宣肺止咳</div>
+<div class="option">C. 辛凉解表，宣肺清热</div>
+<div class="option">D. 辛温解表，宣肺散寒</div>
+<div class="option">E. 疏散风寒</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">35. 何某，女，29岁。产后第20天，仍恶露淋漓不绝，量多，色紫红，质黏稠，有臭秽气，面色潮红，盗汗，口燥咽干，舌质红，脉细数。患者产后23日继而出现头晕、心慌、面色苍白、四肢湿冷、脉细弱，查血常规示:血红蛋白90g/L,  护理人员指导患者饮食调理，最适宜的是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 佛手煲瘦肉粥</div>
+<div class="option">B. 田七炖鸡</div>
+<div class="option">C. 黄芪红枣鸽子汤</div>
+<div class="option">D. 山楂饮</div>
+<div class="option">E. 桃仁煎</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">36. “益火之源，以消阴翳”的治法最适用于<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴盛则寒之证</div>
+<div class="option">B. 阳虚则寒之证</div>
+<div class="option">C. 阴盛伤阳之证</div>
+<div class="option">D. 阴损及阳之证</div>
+<div class="option">E. 阳损及阴之证</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">37. 李某，女，54岁。心悸不宁，动则尤甚，形寒肢冷，胸闷气短，面色苍白，自汗，舌质淡，苔白，脉虚弱。诊断为心悸，辨证分型是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 脾肾阳虚</div>
+<div class="option">B. 痰热扰心</div>
+<div class="option">C. 心脾两虚</div>
+<div class="option">D. 肝肾阴亏</div>
+<div class="option">E. 心阳不振</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">38. 中医阴阳关系中“阴阳离决，精神乃绝”是指<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阴阳平衡关系的破坏</div>
+<div class="option">B. 阴阳对立关系的破坏</div>
+<div class="option">C. 阴阳互根关系的破坏</div>
+<div class="option">D. 阴阳消长关系的破坏</div>
+<div class="option">E. 阴阳转化关系的破坏</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">39. 张某，男性，70岁。咳喘4年余，干咳无痰，腰膝酸软，形体消瘦，午后潮热，夜间盗汗，口干时欲饮。舌淡红，苔薄黄，脉细数。 上述患者的病机是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 肺肾气虚</div>
+<div class="option">B. 肺肾阴虚</div>
+<div class="option">C. 肝脾不和</div>
+<div class="option">D. 心脾两虚</div>
+<div class="option">E. 脾肾阳虚</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">40. 古人提出”春夏养阳，秋冬养阴”旨在强调<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 阳气的重要性</div>
+<div class="option">B. 春夏重在保养阳气</div>
+<div class="option">C. 秋冬重在保养阴气</div>
+<div class="option">D. 保养阴气的重要性</div>
+<div class="option">E. 四时调养阴阳的重要性</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">41. 赖某，女，67岁。患糖尿病3年，经常忘记吃降糖药，近一周尿量多，头晕目眩，耳鸣，腰膝酸软，口干唇燥，失眠心烦，舌红无苔，脉细弦数。诊断消渴，辨证分 型是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 肺肾阴虚</div>
+<div class="option">B. 脾肾阳虚</div>
+<div class="option">C. 肾阴亏虚</div>
+<div class="option">D. 阴阳两虚</div>
+<div class="option">E. 肝阳上亢</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">42. 张某，男性，70岁。咳喘4年余，干咳无痰，腰膝酸软，形体消瘦，午后潮热，夜间盗汗，口干时欲饮。舌淡红，苔薄黄，脉细数。最能提示肾阴虚的症状是<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 腰膝酸软，干咳无痰</div>
+<div class="option">B. 苔薄黄，脉细数</div>
+<div class="option">C. 咳喘盗汗</div>
+<div class="option">D. 腰膝酸软，潮热盗汗</div>
+<div class="option">E. 干咳消瘦</div>
+</div>
+</div>
+<div class="question">
+<div class="question-stem">43. 杜某，女，35岁。昨日冒雨，夜间出现恶寒发热，鼻塞流  涕，咳嗽，痰稀薄色白，今日晨起诸症未见缓解，恶寒更重，无汗 ，头 身疼痛，鼻塞流清涕，舌苔薄白 ，脉浮紧。该患者药物调护宜选用<span class="question-type">(单选题)</span></div>
+<div class="options">
+<div class="option">A. 银翘散加减</div>
+<div class="option">B. 荆防败毒散加减</div>
+<div class="option">C. 止嗽散或杏苏散加减</div>
+<div class="option">D. 二陈汤合三子养亲汤加减</div>
+<div class="option">E. 川芎茶调散加减</div>
+</div>
+</div>
+
+<div class="type-header">二. 简答题（共5题，10分）</div>
+<div class="question">
+<div class="question-stem">44. 简述人体五脏阴阳是怎样划分的。<span class="question-type">(简答题)</span></div>
+<div class="answer-area">作答区：</div>
+</div>
+<div class="question">
+<div class="question-stem">45. 阴阳学说的基本内容包括哪些?<span class="question-type">(简答题)</span></div>
+<div class="answer-area">作答区：</div>
+</div>
+<div class="question">
+<div class="question-stem">46. 阴阳消长<span class="question-type">(简答题)</span></div>
+<div class="answer-area">作答区：</div>
+</div>
+<div class="question">
+<div class="question-stem">47. 阴阳学说<span class="question-type">(简答题)</span></div>
+<div class="answer-area">作答区：</div>
+</div>
+<div class="question">
+<div class="question-stem">48. 阴阳对立<span class="question-type">(简答题)</span></div>
+<div class="answer-area">作答区：</div>
+</div>
+
+<div class="type-header">三. 填空题（共2题，4分）</div>
+<div class="question">
+<div class="question-stem">49. 阴阳具有普遍性、____性、____性、____性的特性。<span class="question-type">(填空题)</span></div>
+<div class="fill-blank">（共3空，请在下方作答区填写）</div>
+<div class="answer-area">作答区：</div>
+</div>
+<div class="question">
+<div class="question-stem">50. 阴阴学说指导养生保健，主张顺应四时，必须适应自然界的阴阳变化规律，即“____,“ ____"。<span class="question-type">(填空题)</span></div>
+<div class="fill-blank">（共2空，请在下方作答区填写）</div>
+<div class="answer-area">作答区：</div>
+</div>
+
+</body>
+</html>
